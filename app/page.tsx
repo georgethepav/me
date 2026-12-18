@@ -41,7 +41,7 @@ export default function Home() {
             <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6 text-white">
               Leading AI adoption in<br />
               <span className="bg-gradient-to-r from-zinc-200 to-zinc-500 bg-clip-text text-transparent">
-                architecture practices.
+                architecture, engineering &amp; construction.
               </span>
             </h1>
 
@@ -308,7 +308,7 @@ export default function Home() {
           <div className="max-w-2xl">
             <p className="text-xs font-semibold tracking-widest text-zinc-500 uppercase mb-4">Speaking and collaboration</p>
             <p className="text-zinc-300 text-lg leading-relaxed mb-4">
-              Open to conversations about AI adoption in architecture practices.
+              Open to conversations about AI adoption in architecture, engineering and construction.
             </p>
             <p className="text-zinc-400 leading-relaxed">
               Whether that is sharing what we have built, advising on governance and policy,
